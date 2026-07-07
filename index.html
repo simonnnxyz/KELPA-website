@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KELPA — Seaweed-Protein Energy Bar | UI/UX Product Website Concept</title>
+<meta name="description" content="A complete premium UI/UX landing page concept for KELPA seaweed-protein energy bars." />
+<style>
+:root{
+  --ink:#071b18;
+  --deep:#062522;
+  --deep2:#08342f;
+  --kelp:#0b5a4f;
+  --kelp2:#11846e;
+  --mint:#dff7e9;
+  --foam:#f8fff9;
+  --cream:#fff9ed;
+  --sand:#f0dfc5;
+  --line:#dfe9df;
+  --muted:#59706a;
+  --white:#ffffff;
+  --gold:#ffc633;
+  --coral:#ff775f;
+  --pink:#f79bb2;
+  --cocoa:#4a2419;
+  --shadow:0 28px 80px rgba(0,0,0,.22);
+  --soft:0 18px 50px rgba(10,64,55,.12);
+  --radius:30px;
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --display: Arial Black, Impact, Inter, system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  color:var(--ink);
+  font-family:var(--font);
+  background:var(--foam);
+  line-height:1.5;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font:inherit}
+.announcement{
+  height:36px;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(90deg,#031b18,#0b4c43,#031b18);
+  color:#eafff2;
+  font-size:13px;
+  letter-spacing:.04em;
+}
+.nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter: blur(16px);
+  border-bottom:1px solid rgba(7,27,24,.08);
+}
+.nav-inner{
+  max-width:1220px;margin:auto;
+  height:74px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 28px;
+}
+.logo{display:flex;gap:12px;align-items:center;font-weight:900;font-size:30px;letter-spacing:.02em}
+.logo-mark{
+  width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+  background:radial-gradient(circle at 30% 30%,#9dffd1,#0b8a73 45%,#05342f 80%);
+  color:#fff;font-size:24px;box-shadow:0 10px 26px rgba(11,90,79,.25)
+}
+.nav-links{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.nav-cta{display:flex;align-items:center;gap:12px}
+.pill-btn{
+  border:0;border-radius:999px;padding:14px 22px;font-weight:900;cursor:pointer;
+  background:var(--ink);color:#fff;box-shadow:0 12px 24px rgba(7,27,24,.15)
+}
+.ghost-btn{
+  border:1px solid rgba(7,27,24,.16);background:#fff;color:var(--ink);box-shadow:none;
+}
+.container{max-width:1220px;margin:auto;padding:0 28px}
+.hero{
+  overflow:hidden;position:relative;background:
+    radial-gradient(circle at 75% 22%, rgba(39,255,184,.22), transparent 28%),
+    radial-gradient(circle at 15% 25%, rgba(255,255,255,.14), transparent 24%),
+    linear-gradient(135deg,#05201e 0%,#073a33 42%,#031815 100%);
+  color:#fff;
+}
+.hero:before,.hero:after{
+  content:"";position:absolute;inset:auto auto 0 0;width:420px;height:760px;opacity:.18;
+  border:34px solid #a6f7d0;border-left:0;border-bottom:0;border-radius:0 280px 0 0;
+  transform:translate(-100px,160px) rotate(-7deg);
+}
+.hero:after{
+  left:auto;right:-140px;bottom:20px;transform:rotate(9deg);
+  border-left:34px solid #a6f7d0;border-right:0;border-top:0;border-bottom:34px solid #a6f7d0;border-radius:280px 0 0 280px;
+}
+.hero-grid{
+  position:relative;z-index:2;min-height:690px;display:grid;grid-template-columns:.92fr 1.08fr;
+  align-items:center;gap:40px;padding:74px 28px 70px;
+}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#aef8cf}
+.eyebrow:before{content:"";width:9px;height:9px;background:#9effc8;border-radius:999px;box-shadow:0 0 0 7px rgba(158,255,200,.14)}
+h1,h2,h3{margin:0;line-height:.98}
+.hero h1{
+  margin-top:16px;font-family:var(--display);font-size:clamp(62px,8vw,112px);letter-spacing:-.07em;max-width:620px;
+}
+.hero-copy{max-width:560px;margin:22px 0 28px;color:#e7f7ef;font-size:18px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+.cta-primary{background:var(--gold);color:#20180a;border-radius:999px;padding:15px 24px;font-weight:950;border:0}
+.cta-outline{background:rgba(255,255,255,.04);color:#fff;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:15px 24px;font-weight:900}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(104px,1fr));gap:12px;max-width:620px}
+.stat{
+  min-height:78px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);
+  border-radius:18px;padding:12px 14px;display:flex;gap:11px;align-items:center;backdrop-filter: blur(14px)
+}
+.stat .icon{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25)}
+.stat strong{display:block;font-size:24px;line-height:1;font-weight:950}
+.stat span{font-size:12px;color:#e5fbef;font-weight:750}
+.stage{
+  position:relative;min-height:540px;display:flex;align-items:center;justify-content:center;
+}
+.stage-card{
+  position:absolute;inset:42px 0 20px 24px;border-radius:44px;background:
+    linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.02));
+  border:1px solid rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.15);
+}
+.bars-stack{position:relative;z-index:3;width:min(620px,100%);display:grid;gap:16px;transform:translateY(-22px)}
+.bar-pack{
+  height:104px;border-radius:16px;position:relative;display:flex;align-items:center;
+  padding:0 122px 0 78px;box-shadow:0 22px 44px rgba(0,0,0,.24);
+  overflow:hidden;border:1px solid rgba(255,255,255,.18);
+}
+.bar-pack:before,.bar-pack:after{
+  content:"";position:absolute;top:0;width:30px;height:100%;
+  background:repeating-linear-gradient(180deg,rgba(0,0,0,.18) 0 4px,rgba(255,255,255,.08) 4px 8px);
+}
+.bar-pack:before{left:0}.bar-pack:after{right:0}
+.bar-pack .kelp-icon{position:absolute;left:32px;font-size:38px;color:rgba(255,255,255,.92)}
+.bar-pack .brand{font-family:var(--display);font-size:58px;line-height:1;letter-spacing:-.06em;color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.06)}
+.bar-pack .desc{position:absolute;left:80px;bottom:18px;font-size:13px;font-weight:850;color:rgba(255,255,255,.92)}
+.bar-pack .badge{
+  position:absolute;right:92px;top:28px;width:58px;height:58px;border-radius:999px;border:2px solid rgba(255,255,255,.75);
+  display:grid;place-items:center;text-align:center;font-size:9px;font-weight:950;line-height:1.05;color:#fff;text-transform:uppercase;
+}
+.bar-pack .macro{position:absolute;right:34px;top:21px;text-align:left;color:#fff;font-weight:950;font-size:15px;line-height:1.05}
+.bar-pack .macro small{display:block;font-size:9px;letter-spacing:.05em;margin-bottom:7px}
+.pack-cocoa{background:linear-gradient(90deg,#34180f,#63301f 55%,#421a12)}
+.pack-pandan{background:linear-gradient(90deg,#f0a80e,#ffc733 55%,#dd8f00)}
+.pack-pink{background:linear-gradient(90deg,#e97896,#faa9bc 55%,#d95f80)}
+.pack-blue{background:linear-gradient(90deg,#163b76,#3866b1 55%,#142b59)}
+.unwrapped{
+  position:absolute;right:-10px;bottom:40px;z-index:5;width:360px;height:110px;transform:rotate(2deg);
+}
+.chewy{
+  position:absolute;right:90px;top:18px;width:245px;height:78px;border-radius:20px 12px 12px 20px;
+  background:
+   radial-gradient(circle at 20% 30%,#e7bf79 0 7px,transparent 8px),
+   radial-gradient(circle at 40% 58%,#f4d99c 0 8px,transparent 9px),
+   radial-gradient(circle at 62% 35%,#c68542 0 7px,transparent 8px),
+   radial-gradient(circle at 80% 62%,#efd7a1 0 8px,transparent 9px),
+   radial-gradient(circle at 52% 70%,#1f6e58 0 3px,transparent 4px),
+   linear-gradient(135deg,#6b351c,#321307);
+  box-shadow:0 18px 34px rgba(0,0,0,.35), inset 0 -8px 18px rgba(0,0,0,.2);
+}
+.wrapper-tip{
+  position:absolute;right:0;top:8px;width:130px;height:92px;border-radius:18px 8px 8px 18px;
+  background:linear-gradient(90deg,#e8e8e8 0 20%,#fbfbfb 20% 30%,#f78aa5 30% 100%);
+  clip-path:polygon(18% 0,100% 0,100% 100%,15% 100%,0 50%);
+  box-shadow:0 12px 28px rgba(0,0,0,.25)
+}
+.sprinkles{position:absolute;right:60px;bottom:5px;color:#d2f3d8;font-size:13px;letter-spacing:10px}
+.section{padding:78px 0}
+.section.alt{background:#fffaf0}
+.section.deep{background:linear-gradient(135deg,#05221f,#0b463e);color:#fff;position:relative;overflow:hidden}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}
+.kicker{font-weight:950;color:var(--kelp2);text-transform:uppercase;letter-spacing:.12em;font-size:13px;margin-bottom:10px}
+.section h2{font-size:clamp(38px,5vw,68px);letter-spacing:-.055em;font-family:var(--display);max-width:800px}
+.section .lead{max-width:560px;color:var(--muted);font-size:17px;margin:0}
+.deep .lead{color:#d8f6e8}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.product-card{
+  background:#fff;border:1px solid #e9eee8;border-radius:28px;box-shadow:var(--soft);overflow:hidden;position:relative
+}
+.product-visual{height:230px;display:grid;place-items:center;padding:20px}
+.product-visual .bar-pack{width:100%;height:86px;transform:none;padding-left:62px;padding-right:115px;box-shadow:0 18px 38px rgba(0,0,0,.15)}
+.product-visual .bar-pack .brand{font-size:42px}.product-visual .bar-pack .desc{left:64px;bottom:14px;font-size:10px}.product-visual .bar-pack .kelp-icon{left:26px;font-size:28px}.product-visual .bar-pack .macro{right:30px;font-size:13px}.product-visual .bar-pack .badge{right:76px;top:25px;width:44px;height:44px;font-size:7px}
+.product-body{padding:0 24px 26px}
+.product-body h3{font-size:24px;letter-spacing:-.03em;margin-bottom:6px}
+.product-body p{color:var(--muted);margin:0 0 18px}
+.price-row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.price{font-weight:950;font-size:22px}
+.mini-btn{border:0;border-radius:999px;background:var(--deep);color:#fff;font-weight:900;padding:12px 16px}
+.blend-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:stretch}
+.formula-card{
+  background:#fff;border:1px solid #e7efe8;border-radius:32px;padding:30px;box-shadow:var(--soft)
+}
+.formula-list{display:grid;gap:16px}
+.formula-item{display:grid;grid-template-columns:68px 1fr;gap:18px;align-items:start;padding:20px;border-radius:24px;background:#f8fff9;border:1px solid #e1efe6}
+.formula-icon{width:58px;height:58px;border-radius:20px;background:#e4f7e9;display:grid;place-items:center;font-size:26px;color:var(--kelp)}
+.formula-item h3{font-size:21px;margin-bottom:5px}
+.formula-item p{margin:0;color:var(--muted)}
+.nutrition-panel{
+  background:linear-gradient(135deg,#092c28,#0a5b4d);border-radius:32px;padding:30px;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden
+}
+.nutrition-panel:after{content:"";position:absolute;right:-60px;bottom:-80px;width:240px;height:240px;border-radius:50%;background:rgba(158,255,200,.12)}
+.nutrition-title{font-size:18px;font-weight:950;text-transform:uppercase;letter-spacing:.1em;color:#abffd0;margin-bottom:18px}
+.nutri-row{display:flex;align-items:center;justify-content:space-between;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.nutri-row strong{font-size:36px;line-height:1}.nutri-row span{color:#e8fff2}
+.note{margin-top:16px;color:#d5f3e5;font-size:13px}
+.benefits-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.benefit{
+  background:#fff;border:1px solid #e5eee7;border-radius:26px;padding:26px;box-shadow:var(--soft)
+}
+.benefit-icon{width:56px;height:56px;border-radius:18px;background:#e4f7e9;display:grid;place-items:center;font-size:27px;margin-bottom:18px}
+.benefit h3{font-size:21px;margin-bottom:8px}.benefit p{margin:0;color:var(--muted)}
+.usage{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px
+}
+.use-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);
+  border-radius:28px;padding:26px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between
+}
+.use-card b{font-size:20px}.use-card p{color:#d7f4e7;margin:10px 0 0}.use-card .time{font-size:42px}
+.product-detail{
+  display:grid;grid-template-columns:.95fr 1.05fr;gap:28px;align-items:stretch
+}
+.gallery{
+  background:linear-gradient(135deg,#eef8ef,#fff);border:1px solid #e2eee5;border-radius:34px;padding:30px;box-shadow:var(--soft);
+  display:grid;place-items:center;min-height:500px;position:relative;overflow:hidden;
+}
+.gallery .bars-stack{width:88%;gap:16px;transform:none}.gallery .bar-pack{height:96px}
+.buy-card{
+  background:#fff;border:1px solid #e5eee7;border-radius:34px;padding:34px;box-shadow:var(--soft)
+}
+.rating{color:#d7a300;font-weight:950;margin-bottom:8px}
+.buy-card h2{font-size:54px;max-width:600px}.buy-card .lead{margin:14px 0 22px}
+.selector{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 22px}
+.select-card{border:1px solid #dfe7df;border-radius:18px;padding:14px;text-align:center;font-weight:900;background:#fff}
+.select-card.active{border-color:var(--kelp2);box-shadow:0 0 0 4px rgba(17,132,110,.12)}
+.qty-row{display:flex;gap:12px;margin:22px 0}
+.qty{width:120px;border:1px solid #dfe7df;border-radius:999px;padding:14px 16px;display:flex;justify-content:space-between;font-weight:950}
+.add{flex:1;border:0;border-radius:999px;background:var(--coral);color:#fff;font-weight:950;font-size:16px}
+.checks{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:18px;color:var(--muted);font-size:14px}
+.comparison{overflow:hidden;border-radius:30px;border:1px solid #dfe8df;box-shadow:var(--soft);background:#fff}
+.compare-row{display:grid;grid-template-columns:1.2fr repeat(4,1fr);border-bottom:1px solid #e4ece4}
+.compare-row:last-child{border-bottom:0}.compare-row > div{padding:18px;border-right:1px solid #e4ece4}.compare-row > div:last-child{border-right:0}
+.compare-head{background:#062522;color:#fff;font-weight:950}
+.tick{font-weight:950;color:var(--kelp2)}
+.bundle{
+  display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center
+}
+.bundle-box{
+  background:#fff;border-radius:36px;padding:34px;color:var(--ink);box-shadow:var(--shadow)
+}
+.bundle-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+details{background:#fff;border:1px solid #e4ece4;border-radius:20px;padding:20px 22px;margin-bottom:12px;box-shadow:0 10px 26px rgba(10,64,55,.06)}
+summary{font-weight:950;cursor:pointer}
+details p{color:var(--muted);margin:12px 0 0}
+.footer{padding:50px 0;background:#031815;color:#cdeee1}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px}
+.footer h3{font-size:18px;margin-bottom:10px}.footer p,.footer a{color:#a9cfc0;font-size:14px}
+.legal{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:20px;color:#94b9ab;font-size:13px}
+@media (max-width:980px){
+  .hero-grid,.blend-grid,.product-detail,.bundle,.faq{grid-template-columns:1fr}
+  .hero-grid{padding-top:48px}
+  .product-grid,.benefits-grid,.usage{grid-template-columns:repeat(2,1fr)}
+  .nav-links{display:none}
+  .stage{min-height:500px}
+}
+@media (max-width:640px){
+  .container,.nav-inner{padding-left:18px;padding-right:18px}
+  .hero-stats,.product-grid,.benefits-grid,.usage,.checks,.selector{grid-template-columns:1fr}
+  .bar-pack{height:86px;padding-left:60px;padding-right:112px}.bar-pack .brand{font-size:40px}.bar-pack .desc{left:62px}
+  .unwrapped{display:none}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+  <div class="announcement">🌿 Plant protein from the sea · Dairy-free concept · Seaweed + soy/pea blend · Premium snack UI/UX concept</div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="logo" href="#"><span class="logo-mark">◒</span><span>KELPA</span></a>
+      <div class="nav-links">
+        <a href="#shop">Shop</a><a href="#blend">The blend</a><a href="#benefits">Benefits</a><a href="#uses">Uses</a><a href="#detail">Product</a>
+      </div>
+      <div class="nav-cta">
+        <a class="pill-btn ghost-btn" href="#why">Why seaweed</a>
+        <a class="pill-btn" href="#shop">Shop now</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">New category concept</div>
+        <h1>Protein<br>from the sea.</h1>
+        <p class="hero-copy">KELPA is a premium seaweed-protein energy bar made for people who want clean convenience: seaweed for minerals and sustainability, soy/pea protein for strength, and chewy nuts for real snack satisfaction.</p>
+        <div class="ctas">
+          <a class="cta-primary" href="#shop">Explore the bars</a>
+          <a class="cta-outline" href="#blend">See the blend</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="icon">🌱</div><div><strong>15g*</strong><span>plant protein</span></div></div>
+          <div class="stat"><div class="icon">🥛</div><div><strong>0g</strong><span>dairy / lactose</span></div></div>
+          <div class="stat"><div class="icon">⚖</div><div><strong>50g</strong><span>bar format</span></div></div>
+          <div class="stat"><div class="icon">✓</div><div><strong>V</strong><span>vegan-ready</span></div></div>
+        </div>
+      </div>
+
+      <div class="stage" aria-label="KELPA product hero">
+        <div class="stage-card"></div>
+        <div class="bars-stack">
+          <div class="bar-pack pack-cocoa">
+            <span class="kelp-icon">〽</span><span class="brand">KELPA</span><span class="desc">Seaweed-Protein Energy Bar</span><span class="badge">Sea Salt<br>Cocoa</span><span class="macro">15g<small>PROTEIN</small>50g<small>BAR</small></span>
+          </div>
+          <div class="bar-pack pack-pandan">
+            <span class="kelp-icon">〽</span><span class="brand">KELPA</span><span class="desc">Seaweed-Protein Energy Bar</span><span class="badge">Pandan<br>Coconut</span><span class="macro">15g<small>PROTEIN</small>50g<small>BAR</small></span>
+          </div>
+          <div class="bar-pack pack-pink">
+            <span class="kelp-icon">〽</span><span class="brand">KELPA</span><span class="desc">Seaweed-Protein Energy Bar</span><span class="badge">Strawberry<br>Nori</span><span class="macro">15g<small>PROTEIN</small>50g<small>BAR</small></span>
+          </div>
+        </div>
+        <div class="unwrapped">
+          <div class="wrapper-tip"></div>
+          <div class="chewy"></div>
+          <div class="sprinkles">✦ ✦ ✦</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section alt" id="shop">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="kicker">Meet the lineup</div>
+            <h2>Three neat wrappers, one ocean protein story.</h2>
+          </div>
+          <p class="lead">This version uses a cleaner OATSIDE-inspired wrapper system: simple horizontal packs, huge brand typography, color-coded flavours, and clear nutrition callouts.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-visual" style="background:#f2e5d8">
+              <div class="bar-pack pack-cocoa"><span class="kelp-icon">〽</span><span class="brand">KELPA</span><span class="desc">Seaweed-Protein Energy Bar</span><span class="badge">Sea Salt<br>Cocoa</span><span class="macro">15g<small>PROTEIN</small>50g<small>BAR</small></span></div>
+            </div>
+            <div class="product-body">
+              <h3>Sea Salt Cocoa</h3>
+              <p>Rich cocoa, a hint of sea salt, and a chewy nut texture.</p>
+              <div class="price-row"><span class="price">RM14.90</span><button class="mini-btn">Shop flavor</button></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-visual" style="background:#fff1cc">
+              <div class="bar-pack pack-pandan"><span class="kelp-icon">〽</span><span class="brand">KELPA</span><span class="desc">Seaweed-Protein Energy Bar</span><span class="badge">Pandan<br>Coconut</span><span class="macro">15g<small>PROTEIN</small>50g<small>BAR</small></span></div>
+            </div>
+            <div class="product-body">
+              <h3>Pandan Coconut</h3>
+              <p>Local pandan aroma with creamy coconut and soy/pea protein.</p>
+              <div class="price-row"><span class="price">RM14.90</span><button class="mini-btn">Shop flavor</button></div>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-visual" style="background:#ffe5ec">
+              <div class="bar-pack pack-pink"><span class="kelp-icon">〽</span><span class="brand">KELPA</span><span class="desc">Seaweed-Protein Energy Bar</span><span class="badge">Strawberry<br>Nori</span><span class="macro">15g<small>PROTEIN</small>50g<small>BAR</small></span></div>
+            </div>
+            <div class="product-body">
+              <h3>Strawberry Nori</h3>
+              <p>Sweet berries with a light nori twist for brand uniqueness.</p>
+              <div class="price-row"><span class="price">RM14.90</span><button class="mini-btn">Shop flavor</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="blend">
+      <div class="container blend-grid">
+        <div>
+          <div class="kicker">Food nutrition logic</div>
+          <h2>The bar is not only pretty. The formula has a reason.</h2>
+          <p class="lead" style="margin-top:18px">KELPA should communicate nutrition in a simple way: seaweed adds the “hero ingredient” story, soy/pea gives practical protein strength, and nuts make the bar satisfying and snackable.</p>
+        </div>
+        <div class="nutrition-panel">
+          <div class="nutrition-title">Concept nutrition targets</div>
+          <div class="nutri-row"><span>Plant protein</span><strong>15g*</strong></div>
+          <div class="nutri-row"><span>Dairy / lactose</span><strong>0g</strong></div>
+          <div class="nutri-row"><span>Serving format</span><strong>50g</strong></div>
+          <div class="nutri-row"><span>Target SRP</span><strong>RM14.90</strong></div>
+          <p class="note">*Targets are for presentation only. Final macros, halal status, iodine level, allergen label, and food-safety claims must be lab-verified.</p>
+        </div>
+      </div>
+
+      <div class="container" style="margin-top:28px">
+        <div class="formula-card">
+          <div class="formula-list">
+            <div class="formula-item"><div class="formula-icon">🌊</div><div><h3>Seaweed protein + seaweed powder</h3><p>Creates the unique “protein from the sea” story and contributes trace minerals such as iodine, iron, and magnesium depending on final sourcing.</p></div></div>
+            <div class="formula-item"><div class="formula-icon">🌱</div><div><h3>Soy / pea protein base</h3><p>Improves protein density and makes the bar more scalable and affordable compared with relying on pure seaweed protein.</p></div></div>
+            <div class="formula-item"><div class="formula-icon">🥜</div><div><h3>Nuts, seeds, and fibre</h3><p>Adds chew, texture, satiety, and a more premium snack experience so the product feels like real food, not only a supplement.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="benefits">
+      <div class="container">
+        <div class="section-head">
+          <div><div class="kicker">Benefits</div><h2>Benefits that go beyond protein.</h2></div>
+          <p class="lead">Use short, credible benefit claims. Avoid overclaiming before the food formulation is lab-tested.</p>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit"><div class="benefit-icon">⚡</div><h3>Steady energy</h3><p>Protein, fibre, and nuts help keep the user satisfied longer during busy days.</p></div>
+          <div class="benefit"><div class="benefit-icon">🏋️</div><h3>Post-workout support</h3><p>A convenient plant-protein snack to take after gym, class, work, or sport.</p></div>
+          <div class="benefit"><div class="benefit-icon">〽</div><h3>Mineral-rich story</h3><p>Seaweed gives a distinctive mineral story compared with normal oat or whey bars.</p></div>
+          <div class="benefit"><div class="benefit-icon">🌿</div><h3>Dairy-free convenience</h3><p>Suitable as a concept for plant-based, lactose-free, and halal-ready positioning.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section deep" id="uses">
+      <div class="container">
+        <div class="section-head">
+          <div><div class="kicker" style="color:#aef8cf">Best uses</div><h2>Where the product fits into daily life.</h2></div>
+          <p class="lead">The UX should show “when to eat it” so customers understand the product immediately.</p>
+        </div>
+        <div class="usage">
+          <div class="use-card"><span class="time">🏃</span><div><b>Pre-workout fuel</b><p>Light snack before gym or sport when the user wants convenient energy.</p></div></div>
+          <div class="use-card"><span class="time">💪</span><div><b>Post-workout snack</b><p>Protein-focused option after exercise, especially for dairy-free users.</p></div></div>
+          <div class="use-card"><span class="time">☀️</span><div><b>Midday boost</b><p>Office, campus, or study break snack when lunch is still far away.</p></div></div>
+          <div class="use-card"><span class="time">🎒</span><div><b>Travel carry</b><p>Small, sealed, easy-to-carry bar for commute, flights, or road trips.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="detail">
+      <div class="container product-detail">
+        <div class="gallery">
+          <div class="bars-stack">
+            <div class="bar-pack pack-cocoa"><span class="kelp-icon">〽</span><span class="brand">KELPA</span><span class="desc">Seaweed-Protein Energy Bar</span><span class="badge">Sea Salt<br>Cocoa</span><span class="macro">15g<small>PROTEIN</small>50g<small>BAR</small></span></div>
+            <div class="bar-pack pack-pandan"><span class="kelp-icon">〽</span><span class="brand">KELPA</span><span class="desc">Seaweed-Protein Energy Bar</span><span class="badge">Pandan<br>Coconut</span><span class="macro">15g<small>PROTEIN</small>50g<small>BAR</small></span></div>
+            <div class="bar-pack pack-pink"><span class="kelp-icon">〽</span><span class="brand">KELPA</span><span class="desc">Seaweed-Protein Energy Bar</span><span class="badge">Strawberry<br>Nori</span><span class="macro">15g<small>PROTEIN</small>50g<small>BAR</small></span></div>
+          </div>
+        </div>
+        <div class="buy-card">
+          <div class="rating">★★★★★ 4.9 concept rating</div>
+          <h2>12-bar discovery box</h2>
+          <p class="lead">A neat product-detail section makes the page feel more complete like a real ecommerce website. Users can choose flavours, understand benefits, and see the bundle value.</p>
+          <div class="selector">
+            <div class="select-card active">Mixed box</div>
+            <div class="select-card">Cocoa only</div>
+            <div class="select-card">Pandan only</div>
+          </div>
+          <div class="qty-row">
+            <div class="qty"><span>−</span><span>1</span><span>+</span></div>
+            <button class="add">Add bundle · RM149</button>
+          </div>
+          <div class="checks">
+            <span>✓ Dairy-free concept</span>
+            <span>✓ Plant protein</span>
+            <span>✓ 50g bar format</span>
+            <span>✓ Premium shelf look</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="why">
+      <div class="container">
+        <div class="section-head">
+          <div><div class="kicker">Positioning</div><h2>Why seaweed makes KELPA different.</h2></div>
+          <p class="lead">This comparison gives your project more depth and makes the value proposition clearer than a short visual-only page.</p>
+        </div>
+        <div class="comparison">
+          <div class="compare-row compare-head"><div>Feature</div><div>KELPA</div><div>Whey bar</div><div>Oat bar</div><div>Normal soy bar</div></div>
+          <div class="compare-row"><div>Plant-based concept</div><div class="tick">Strong</div><div>Weak</div><div>Moderate</div><div>Strong</div></div>
+          <div class="compare-row"><div>Dairy-free positioning</div><div class="tick">Yes</div><div>No</div><div>Often yes</div><div>Often yes</div></div>
+          <div class="compare-row"><div>Mineral + ocean story</div><div class="tick">Strong</div><div>Weak</div><div>Weak</div><div>Weak</div></div>
+          <div class="compare-row"><div>Premium category differentiation</div><div class="tick">High</div><div>High</div><div>Medium</div><div>Low-medium</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section deep">
+      <div class="container bundle">
+        <div>
+          <div class="kicker" style="color:#aef8cf">Bundle CTA</div>
+          <h2>Try the full ocean-powered lineup.</h2>
+          <p class="lead" style="margin-top:18px">A stronger landing page needs one final conversion section. This gives the user a clear end-point after reading benefits and product details.</p>
+        </div>
+        <div class="bundle-box">
+          <h3 style="font-size:34px;margin:0 0 8px">Discovery Box</h3>
+          <p style="color:var(--muted);margin:0 0 18px">12 bars · 4 Sea Salt Cocoa · 4 Pandan Coconut · 4 Strawberry Nori</p>
+          <div class="price-row"><span class="price">RM149</span><span style="color:var(--muted)">~RM12.40 / bar</span></div>
+          <div class="bundle-actions">
+            <a class="cta-primary" href="#shop">Build my box</a>
+            <a class="pill-btn ghost-btn" href="#blend">View nutrition logic</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container faq">
+        <div>
+          <div class="kicker">FAQ</div>
+          <h2>Cleaner information, better trust.</h2>
+        </div>
+        <div>
+          <details open><summary>Is KELPA a real final food formulation?</summary><p>This page is a UI/UX and product-design concept. Final nutrition facts, allergen labels, halal certification, iodine level, and heavy-metal safety must be validated before real launch.</p></details>
+          <details><summary>Why mix seaweed with soy/pea protein?</summary><p>Seaweed gives differentiation, minerals, and sustainability storytelling. Soy/pea protein gives practical protein density, cost control, and scalable supply.</p></details>
+          <details><summary>Who is the product for?</summary><p>Busy students, office workers, gym users, flexitarians, and consumers who want a dairy-free premium snack with a unique plant-protein story.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><div class="logo" style="color:#fff"><span class="logo-mark">◒</span><span>KELPA</span></div><p>Plant protein from the sea. A premium seaweed-protein energy bar concept for a clean, neat, complete UI/UX project website.</p></div>
+      <div><h3>Shop</h3><p>Sea Salt Cocoa<br>Pandan Coconut<br>Strawberry Nori</p></div>
+      <div><h3>Learn</h3><p>The blend<br>Benefits<br>Best uses</p></div>
+      <div><h3>Project note</h3><p>Built for presentation, startup pitch, and product UI/UX design direction.</p></div>
+    </div>
+    <div class="container legal">*Concept nutrition targets for presentation only; final formulation and claims must be validated. Do not present as final food label without lab testing.</div>
+  </footer>
+</body>
+</html>
